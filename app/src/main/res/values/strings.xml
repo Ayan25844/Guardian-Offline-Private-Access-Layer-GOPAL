@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">GOPAL</string>
+    <string name="wake_notification_channel_name">GOPAL Voice Listener</string>
+    <string name="wake_notification_channel_desc">Keeps GOPAL listening for Gopal while Wake Mode is active</string>
+    <string name="wake_notification_title">GOPAL Wake Mode Active</string>
+    <string name="wake_notification_text_idle">Say \"Gopal\" to ask for help</string>
+    <string name="wake_notification_text_command">Listening for your command…</string>
+    <string name="wake_notification_text_speaking">Speaking response…</string>
+    <string name="wake_notification_text_confirm">Waiting for your confirmation…</string>
+    <string name="action_stop_wake_mode">Stop Wake Mode</string>
+    <string name="notification_listener_label">GOPAL Notification Reader</string>
+    <string name="accessibility_service_label">GOPAL Screen Helper</string>
+    <string name="accessibility_service_description">Allows GOPAL to read visible text on your screen aloud and perform Back, Home, or Scroll commands when you ask. Password fields are always skipped and nothing leaves your phone.</string>
+</resources>
