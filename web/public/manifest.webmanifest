@@ -1,0 +1,17 @@
+{
+  "name": "GOPAL Web Companion",
+  "short_name": "GOPAL Web",
+  "description": "Independent browser-based everyday assistant, local contacts, reminders, medicine OCR, and quick actions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7f6",
+  "theme_color": "#0f5c4d",
+  "icons": [
+    {
+      "src": "/icons/gopal-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
